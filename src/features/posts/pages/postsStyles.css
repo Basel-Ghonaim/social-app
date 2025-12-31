@@ -1,0 +1,10 @@
+.container-posts {
+  max-width: 1600px;
+  margin: auto;
+}
+
+.posts-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
